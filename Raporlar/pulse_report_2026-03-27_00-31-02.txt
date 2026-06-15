@@ -1,0 +1,24 @@
+============================================================
+Doğrulanmış Veri
+============================================================
+
+PULSE CHECK - RAPOR
+2026-03-27 00:31:02
+============================================================
+
+--- QUALITY PANEL (Anlık + İstatistik) ---
+Anlık - Latency: 160.0 ms | Jitter: 63.7 ms | Packet Loss: 0.0 %
+Örnek: 50 | Kayıp: 0 (%0.0) | Gecikme min/max/ort: 45.0 / 1075.9 / 238.1 ms | 100ms üzeri: 46
+
+--- LOG (Son 20 Kayıt) ---
+[00:30:05] [INFO] Pulse Check Sistemi Aktif
+[00:30:07] [WARNING] Yüksek gecikme algılandı!
+[00:30:20] [WARNING] Yüksek gecikme algılandı!
+[00:30:40] [WARNING] Yüksek gecikme algılandı!
+[00:30:54] [WARNING] Yüksek gecikme algılandı!
+[00:31:00] [WARNING] Yüksek gecikme algılandı!
+
+--- ANALİZ ÖZETİ (TÜM SÜRE) ---
+Ortalama Ping: 238.1 ms | Maksimum Ping: 1075.9 ms | Kalite: Zayıf | Uptime: 0.9 dk
+
+============================================================

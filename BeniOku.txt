@@ -1,0 +1,42 @@
+ Pulse Check: Ağ ve Sistem Performans Analizörü
+Pulse Check, kullanıcıların internet bağlantı kalitesini ve sistem kaynak kullanımını gerçek zamanlı olarak izlemelerini sağlayan profesyonel bir masaüstü yazılımıdır. Sadece veri indirme hızını değil, bağlantının ne kadar "kararlı" olduğunu ölçmek için tasarlanmıştır.
+
+Öne Çıkan Özellikler
+Dinamik Hedef Analizi: Kullanıcının girdiği herhangi bir web adresine (URL/IP) saniyelik ping istekleri gönderir.
+
+Gerçek Zamanlı Metrikler: Latency (Gecikme), Jitter (Dalgalanma) ve Packet Loss (Paket Kaybı) değerlerini anlık hesaplar.
+
+Sistem İzleme: İşlemci (CPU) ve Bellek (RAM) kullanım oranlarını eş zamanlı takip eder.
+
+Ağ Trafik Paneli: Ağ kartı üzerinden geçen anlık Download ve Upload miktarını görüntüler.
+
+Görsel Analiz Grafiği: Bağlantı kalitesini zaman çizelgesi üzerinde zengin bir grafik ile sunar.
+
+Raporlama: Analiz sonuçlarını tarih ve saat damgalı bir .txt dosyasına dışa aktarır.
+
+ Kurulum ve Çalıştırma
+Yazılım "Standalone" (bağımsız) mimaride geliştirilmiştir.
+
+PulseCheck.exe dosyasını indirin.
+
+Herhangi bir kütüphane kurulumu yapmadan doğrudan çalıştırın.
+
+Analiz etmek istediğiniz web sitesini girip "Başlat" butonuna basın.
+
+ Teknik Detaylar (Gereksinim Analizi)
+Dil: Python
+
+Kütüphaneler: - psutil: Sistem ve ağ verilerini çekmek için.
+
+threading: Arayüzün donmaması ve verilerin eş zamanlı işlenmesi için.
+
+customtkinter / tkinter: Modern kullanıcı arayüzü tasarımı için.
+
+Yazılım Kalite Standartları
+Bu yazılım geliştirilirken aşağıdaki kalite kriterleri önceliklendirilmiştir:
+
+Hata Yönetimi: Geçersiz veri girişleri ve internet kesintileri kontrol altına alınmıştır; sistem çökmez.
+
+Kullanılabilirlik: Bağlantı durumuna göre değişen dinamik renk kodları (Yeşil/Sarı/Kırmızı) ile kullanıcıya anlık geri bildirim verilir.
+
+Doğruluk: Veriler, endüstri standardı araçlarla (Windows CMD Ping, Task Manager) kıyaslanarak doğrulanmıştır.
